@@ -1,0 +1,38 @@
+.tp-nav{
+    &-tabs{
+        margin-bottom:60px;
+        margin-top:60px;
+        border:1px solid #E0DEE6;
+        border-radius:12px;
+    }
+    &-link{
+        width:33.33%;
+        font-size:16px;
+        font-weight:500;
+        line-height:1.75;
+        letter-spacing:-2%;
+        &.active{
+        background-color:var(--btn-color);
+        border-radius:12px;
+        }
+    }
+}
+.tp-featers{
+    &-title{
+        font-size:50px;
+        line-height:1;
+        margin-bottom:25px;
+    }
+    &-text{
+        font-size: 16px;
+        font-weight: 400;
+        line-height:26px;
+        letter-spacing:-2%;
+    }
+    &-img{
+        text-align:right;
+        & img{
+        border-radius:24px;
+        }
+    }
+}

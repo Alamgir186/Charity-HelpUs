@@ -1,0 +1,38 @@
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Sue+Ellen+Francisco&display=swap');
+body{
+      font-family: "Inter", sans-serif;
+      background-color:var(--background-color);
+}
+.subtitle{
+    font-family: "Sue Ellen Francisco", cursive;
+    font-weight: 400;
+    line-height:2;
+    color:var(--sub-title);
+    letter-spacing:0;
+    font-size:30px;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6{
+      font-family: "Fraunces", serif;
+      font-weight:700;
+      color:var(--header-color);
+      letter-spacing: -4%;
+      line-height:64px;
+
+}
+p{
+      letter-spacing:-2%;
+      font-weight:400;
+      color:var(--text-color);
+}
+.tp-header-container{
+      max-width:1424px;
+}
+.tp-title{
+      font-size:60px;
+}

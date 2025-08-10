@@ -1,0 +1,35 @@
+.fan-face-sec{
+    padding:100px 0;
+}
+.tp-face{
+    &-sub-title{
+        margin-bottom:40px;
+        font-size: 30px;
+        line-height: 2;
+        color:var(--sub-title);
+    }
+    &-content{
+        display:flex;
+        gap:100px;
+    }
+    &-area{
+        border-left:2px solid var(--btn-color);
+        & :last-child{
+            margin-right:0;
+        }
+    }
+   &-box{
+    padding-left:20px;
+   }
+   &-title{
+    font-size:80px;
+    line-height:0.8;
+    margin-bottom:24px;
+   }
+   &-text{
+    font-size:18px;
+    line-height:1.3;
+    font-weight:300;
+
+   }
+}

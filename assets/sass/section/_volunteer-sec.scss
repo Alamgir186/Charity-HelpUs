@@ -1,0 +1,66 @@
+.tp-volunteers-sec{
+    padding-top:150px;
+}
+.tp-vol{
+    &-info{
+    margin-bottom:60px;
+    }
+    &-sub-title{
+        font-size:30px;
+        line-height:2;
+        letter-spacing:0;
+        color:var(--sub-title);
+        margin-bottom:10px;
+    }
+    &-title{
+        font-size:60px;
+    }
+    &-world-map{
+        position:relative;
+    }
+    &-shape{
+        & img{
+            border-radius:50%;
+            border:2px solid var(--white-color);
+            position:absolute;
+        }
+    }
+}
+.tp-author-img{
+    &-1{
+        top:38%;
+        left:15%;
+    }
+    &-2{
+        top: 12%;
+        left: 26%;
+    }
+    &-3{
+        top: 5%;
+        left: 47%;
+    }
+    &-4{
+        bottom: 14%;
+        left: 31%;
+    }
+    &-5{
+        bottom: 36%;
+        left: 49%;
+    }
+    &-6{
+        top: 36%;
+        right: 31%;
+    }
+    &-7{
+        top: 8%;
+        right: 23%;
+    }
+    &-8{
+        bottom: 19%;
+        right: 9%;
+    }
+    &-9{
+        right: 9%;
+        top: 29%;
+    }
+}

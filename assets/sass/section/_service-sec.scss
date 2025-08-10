@@ -1,0 +1,35 @@
+
+
+.tp-service{
+    &-title{
+        font-size: 24px;
+        letter-spacing: -2%;
+        margin-top: 20px;
+        margin-bottom: 15px;
+    }
+    &-text{
+        font-size:15px;
+        line-height:1.6;
+        letter-spacing:0;
+        margin:0;
+    }
+    &-box{
+        padding:52px 0;
+        border-top-left-radius:12px;
+        border-top-right-radius:12px;
+        position:relative;
+        top: -40%;
+    }
+    &-bottom-1{
+        border-bottom:2px solid red;
+    }
+    &-bottom-2{
+        border-bottom:2px solid rgba(0, 153, 255, 0.597);
+    }
+    &-bottom-3{
+        border-bottom:2px solid yellow;
+    }
+    &-bottom-4{
+        border-bottom:2px solid #24073d7e ;
+    }
+}

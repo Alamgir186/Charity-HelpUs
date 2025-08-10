@@ -1,0 +1,77 @@
+.tp-header-transparent {
+  position: absolute;
+  top: 30px;
+  left: 0;
+  right: 0;
+}
+.tp-header-bg {
+  background-color: white;
+  border-radius: 12px;
+}
+.tp-header-logo-box {
+  position: relative;
+  border-radius: 12px;
+  top: 0;
+  left: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.tp-header-logo-box img {
+  height: 100%;
+  width: 100%;
+}
+.tp-header-logo {
+  position: absolute;
+}
+.tp-header-content {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.tp-header-content ul {
+  list-style: none;
+  margin-left: 50px;
+  padding: 0;
+  margin-bottom: 0;
+}
+.tp-header-content ul li {
+  margin-right: 36px;
+  display: inline-block;
+  position: relative;
+}
+.tp-header-content ul li a {
+  font-size: 16px;
+  font-weight: 600;
+  line-height: auto;
+  letter-spacing: 0%;
+  display: block;
+  padding: 23px 0;
+  text-transform: capitalize;
+  color: var(--nav-color);
+}
+.tp-header-content ul li .sub-menu {
+  position: absolute;
+  opacity: 0;
+  visibility: hidden;
+  margin: 0;
+  width: 200px;
+}
+.tp-header-content ul li .sub-menu li {
+  display: block;
+  margin: 0;
+}
+.tp-header-content ul li .sub-menu li a {
+  padding: 10px 15px;
+}
+.tp-header-content {
+  margin-right: 5px;
+}
+.tp-header-btn {
+  margin-left: 26px;
+}
+.tp-header-phone {
+  font-size: 15px;
+  font-weight: 600;
+}/*# sourceMappingURL=index.css.map */

@@ -1,0 +1,104 @@
+.tp-header{
+    &-transparent{
+        position:absolute;
+        top:30px;
+        left:0;
+        right:0;
+    }
+    &-bg{
+        background-color:white;
+        border-radius:12px;
+    }
+    &-logo-box{
+        position: relative;
+        border-radius: 12px;
+        top: 0;
+        left: 0;
+       
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        img{
+            height: 100%;
+            width: 100%;
+        }
+    }
+    &-logo{
+        position:absolute;
+    }
+    &-content{
+        width: 100%;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        & ul{
+            list-style:none;
+            margin-left:50px;
+            padding:0;
+            margin-bottom:0;
+            & li{
+                margin-right:36px;
+                display:inline-block;
+                position:relative;
+                & a{
+                    font-size:16px;
+                    font-weight:600;
+                    line-height:auto;
+                    letter-spacing: 0%;
+                    display:block;
+                    padding:23px 0;
+                    text-transform:capitalize;
+                    color:var(--nav-color);
+                }
+                & .sub-menu{
+                    position:absolute;
+                    opacity:0;
+                    visibility:hidden;
+                    margin:0;
+                    width:200px;
+                    & li{
+                        display:block;
+                        margin:0;
+                        & a{
+                            padding:10px 15px;
+                        }
+                    }
+                }
+            }
+        }
+    }
+    &-content{
+        margin-right:5px;
+    }
+    &-btn{
+        margin-left:26px;
+    }
+    &-phone{
+        font-size:15px;
+        font-weight:600;
+    }
+    
+}
+
+
+
+// .tp-header-logo-box {
+//   position: relative;
+//   border-radius: 12px;
+//   top: 0;
+//   left: 0;
+//   height: 100%;
+//   display: flex;
+//   align-items: center;
+//   justify-content: center;
+//   width: 220px;
+//   img{
+//     position: absolute;
+//   }
+// }
+// .tp-header-logo {
+//   position: relative;
+//   display: flex;
+//   align-items: center;
+//   top: 0;
+// }
